@@ -1,0 +1,36 @@
+BILAN ET REFLEXION - PIXEL ADVENTURE
+
+Nom :
+Cours :
+Date :
+
+1. Utilisation de l'intelligence artificielle
+J'ai utilisé l'intelligence artificielle comme outil d'aide pour [décrire précisément
+les tâches pour lesquelles tu l'as utilisée]. Elle m'a aidé à [expliquer ce qui
+t'a été utile]. J'ai ensuite vérifié et testé le code. Une limite que j'ai remarquée
+est [donner un exemple réel].
+
+2. Débogage
+Un problème rencontré pendant le développement était [décrire une erreur réelle].
+Pour le résoudre, j'ai [expliquer les étapes suivies]. J'ai vérifié la correction
+en [expliquer le test effectué].
+
+3. Choix de conception
+J'ai choisi un jeu de plateforme parce que [raison personnelle].
+J'ai séparé le programme en plusieurs fichiers afin de [expliquer l'avantage].
+Les classes Player, Enemy et Projectile permettent de [expliquer leur rôle].
+
+4. Fonctionnement du jeu
+Le joueur se déplace avec les flèches ou les touches A et D. Il peut sauter avec
+ESPACE et lancer des projectiles avec F. Les pièces augmentent le score. Les
+ennemis peuvent faire perdre des vies. Le joueur doit atteindre la sortie de
+chaque niveau. Le deuxième niveau est plus difficile.
+
+5. Ce que j'ai appris
+Pendant ce projet, j'ai appris à [nommer des notions que tu comprends réellement].
+La partie la plus difficile était [réponse personnelle]. Si je recommençais,
+j'améliorerais [une amélioration possible].
+
+IMPORTANT
+Complète les parties entre crochets avec ton expérience réelle. Ne remets pas ce
+document sans l'avoir personnalisé et sans pouvoir expliquer le code.
